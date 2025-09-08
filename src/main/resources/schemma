@@ -1,0 +1,5 @@
+INSERT INTO Pessoa  (id, nome, idade, email) VALUES (1, 'Ana Souza', 28, 'ana.souza@email.com');
+INSERT INTO Pessoa  (id, nome, idade, email) VALUES (2, 'Carlos Mendes', 35, 'carlos.mendes@email.com');
+INSERT INTO Pessoa  (id, nome, idade, email) VALUES (3, 'Beatriz Lima', 22, 'beatriz.lima@email.com');
+INSERT INTO Pessoa  (id, nome, idade, email) VALUES (4, 'João Silva', 40, 'joao.silva@email.com');
+INSERT INTO Pessoa  (id, nome, idade, email) VALUES (5, 'Mariana Costa', 31, 'mariana.costa@email.com');
